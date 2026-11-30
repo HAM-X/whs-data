@@ -1,125 +1,157 @@
 {
- "run_utc": "2026-11-29T23:12:00.792196+00:00",
- "run_local": "Mon 30 Nov 02:12",
+ "run_utc": "2026-11-30T00:12:01.156198+00:00",
+ "run_local": "Mon 30 Nov 03:12",
  "backfill": false,
  "problems": [
   {
-   "key": "ALL:stale",
-   "sym": "ALL",
-   "text": "8 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
+   "key": "EURUSD:stale",
+   "sym": "EURUSD",
+   "text": "EURUSD: newest bar is 49h behind",
+   "lag": 49.0
   },
   {
-   "key": "ALL:gaps",
-   "sym": "ALL",
-   "text": "8 of 9 futures missing hours at once \u2014 exchange holiday or Yahoo outage"
+   "key": "GBPUSD:stale",
+   "sym": "GBPUSD",
+   "text": "GBPUSD: newest bar is 49h behind",
+   "lag": 49.0
+  },
+  {
+   "key": "AUDUSD:stale",
+   "sym": "AUDUSD",
+   "text": "AUDUSD: newest bar is 48h behind",
+   "lag": 48.0
+  },
+  {
+   "key": "NZDUSD:stale",
+   "sym": "NZDUSD",
+   "text": "NZDUSD: newest bar is 48h behind",
+   "lag": 48.0
+  },
+  {
+   "key": "USDJPY:stale",
+   "sym": "USDJPY",
+   "text": "USDJPY: newest bar is 49h behind",
+   "lag": 49.0
+  },
+  {
+   "key": "USDCAD:stale",
+   "sym": "USDCAD",
+   "text": "USDCAD: newest bar is 48h behind",
+   "lag": 48.0
+  },
+  {
+   "key": "USDCHF:stale",
+   "sym": "USDCHF",
+   "text": "USDCHF: newest bar is 49h behind",
+   "lag": 49.0
   }
  ],
  "symbols": {
   "6E": {
    "kind": "future",
    "yahoo": "6E=F",
-   "bars": 12089,
-   "added": 0,
+   "bars": 12090,
+   "added": 1,
    "revised": 70,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "6B": {
    "kind": "future",
    "yahoo": "6B=F",
-   "bars": 12092,
-   "added": 0,
+   "bars": 12093,
+   "added": 1,
    "revised": 70,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "6A": {
    "kind": "future",
    "yahoo": "6A=F",
-   "bars": 12091,
-   "added": 0,
+   "bars": 12092,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "6N": {
    "kind": "future",
    "yahoo": "6N=F",
-   "bars": 12093,
-   "added": 0,
+   "bars": 12094,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "6J": {
    "kind": "future",
    "yahoo": "6J=F",
-   "bars": 12091,
-   "added": 0,
+   "bars": 12092,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "6C": {
    "kind": "future",
    "yahoo": "6C=F",
-   "bars": 12095,
-   "added": 0,
+   "bars": 12096,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "6S": {
    "kind": "future",
    "yahoo": "6S=F",
-   "bars": 12091,
-   "added": 0,
+   "bars": 12092,
+   "added": 1,
    "revised": 70,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "GC": {
    "kind": "future",
    "yahoo": "GC=F",
-   "bars": 12090,
-   "added": 0,
+   "bars": 12091,
+   "added": 1,
    "revised": 70,
    "first": "2024-10-18T14:00:00+00:00",
-   "last": "2026-11-27T18:00:00+00:00",
-   "last_local": "Fri 27 Nov 21:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "DX": {
    "kind": "future",
    "yahoo": "DX-Y.NYB",
-   "bars": 12611,
+   "bars": 12612,
    "added": 1,
-   "revised": 73,
+   "revised": 74,
    "first": "2024-10-18T15:00:00+00:00",
-   "last": "2026-11-29T22:00:00+00:00",
-   "last_local": "Mon 30 Nov 01:00",
+   "last": "2026-11-29T23:00:00+00:00",
+   "last_local": "Mon 30 Nov 02:00",
    "error": null,
    "status": "ok"
   },
@@ -128,24 +160,24 @@
    "yahoo": "EURUSD=X",
    "bars": 13029,
    "added": 0,
-   "revised": 117,
+   "revised": 93,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-11-27T22:00:00+00:00",
    "last_local": "Sat 28 Nov 01:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "GBPUSD": {
    "kind": "spot",
    "yahoo": "GBPUSD=X",
    "bars": 13032,
    "added": 0,
-   "revised": 119,
+   "revised": 95,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-11-27T22:00:00+00:00",
    "last_local": "Sat 28 Nov 01:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "AUDUSD": {
    "kind": "spot",
@@ -157,7 +189,7 @@
    "last": "2026-11-27T23:00:00+00:00",
    "last_local": "Sat 28 Nov 02:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "NZDUSD": {
    "kind": "spot",
@@ -169,31 +201,31 @@
    "last": "2026-11-27T23:00:00+00:00",
    "last_local": "Sat 28 Nov 02:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "USDJPY": {
    "kind": "spot",
    "yahoo": "JPY=X",
    "bars": 12957,
    "added": 0,
-   "revised": 119,
+   "revised": 95,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-11-27T22:00:00+00:00",
    "last_local": "Sat 28 Nov 01:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
    "bars": 13097,
    "added": 0,
-   "revised": 120,
+   "revised": 96,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-11-27T23:00:00+00:00",
    "last_local": "Sat 28 Nov 02:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "USDCHF": {
    "kind": "spot",
@@ -205,7 +237,7 @@
    "last": "2026-11-27T22:00:00+00:00",
    "last_local": "Sat 28 Nov 01:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "XAUUSD": {
    "kind": "spot",
