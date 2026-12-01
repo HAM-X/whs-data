@@ -865,11 +865,12 @@
 "entry": 3662.899902,
 "stop": 3670.598004763822,
 "target": 3582.3002939999997,
-"status": "open",
-"r": 1.17,
-"best": 1.32,
-"held": 18,
+"status": "closed",
+"r": 0.39,
+"best": 1.68,
+"held": 19,
 "inv": 3669.0,
-"shadow": false
+"shadow": false,
+"closed": "2026-12-01T06:05:00+00:00"
 }
 ]
