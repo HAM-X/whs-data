@@ -4124,7 +4124,7 @@
 "target": 1.0854500534999998,
 "inv": 1.1050499674999998,
 "chance": 0.717,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
