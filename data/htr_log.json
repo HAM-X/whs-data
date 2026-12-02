@@ -4396,7 +4396,7 @@
 "target": 0.0062327501365,
 "inv": 0.0062237498345,
 "chance": 0.417,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
