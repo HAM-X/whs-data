@@ -4588,9 +4588,25 @@
 "target": 3736.9998775000004,
 "inv": 3792.5999755000003,
 "chance": 0.622,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "leaning DISTRIBUTION",
+"grade": "lean",
+"phase": "A"
+},
+{
+"kind": "campaign",
+"key": "GC",
+"tf": "4h",
+"side": 1,
+"t": "2026-12-04T03:12:00.965716+00:00",
+"c": 3722.300049,
+"target": 3978.5001224999996,
+"inv": 3278.9000244999997,
+"chance": 0.634,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "A"
 }
