@@ -960,11 +960,12 @@
 "entry": 1.297799945,
 "stop": 1.2976453778823513,
 "target": 1.305199981,
-"status": "open",
+"status": "closed",
 "r": 5.13,
 "best": 7.12,
 "held": 14,
 "inv": 1.297700047,
-"shadow": false
+"shadow": false,
+"closed": "2026-12-07T05:00:00+00:00"
 }
 ]
