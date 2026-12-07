@@ -4737,5 +4737,18 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "B"
+},
+{
+"kind": "touch",
+"key": "6N",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-07T08:30:00+00:00",
+"c": 0.5401499867,
+"target": 0.53830000755,
+"inv": 0.5404922869288615,
+"chance": 0.156,
+"status": "open",
+"grade": "demand in control \u2014 wide bar on effort, closed on the high"
 }
 ]
