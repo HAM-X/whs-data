@@ -4748,7 +4748,7 @@
 "target": 0.53830000755,
 "inv": 0.5404922869288615,
 "chance": 0.156,
-"status": "open",
+"status": "miss",
 "grade": "demand in control \u2014 wide bar on effort, closed on the high"
 },
 {
@@ -4777,6 +4777,22 @@
 "target": 0.54240003225,
 "inv": 0.5341999828500001,
 "chance": 0.713,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "B"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-07T11:12:01.301986+00:00",
+"c": 1.175500035,
+"target": 1.1825751070000001,
+"inv": 1.1676748989999999,
+"chance": 0.525,
 "status": "open",
 "wick": true,
 "label": "leaning ACCUMULATION",
