@@ -5384,5 +5384,21 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "A"
+},
+{
+"kind": "campaign",
+"key": "6A",
+"tf": "1h",
+"side": -1,
+"t": "2026-12-09T22:12:01.265798+00:00",
+"c": 0.6600999832,
+"target": 0.65045002095,
+"inv": 0.67125001555,
+"chance": 0.536,
+"status": "open",
+"wick": true,
+"label": "leaning DISTRIBUTION",
+"grade": "lean",
+"phase": "B"
 }
 ]
