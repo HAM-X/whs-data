@@ -5193,10 +5193,26 @@
 "target": 0.54240003225,
 "inv": 0.5341999828500001,
 "chance": 0.921,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "ACCUMULATION",
 "grade": "shown",
 "phase": "C"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-09T08:12:01.056099+00:00",
+"c": 1.169149995,
+"target": 1.1676748989999999,
+"inv": 1.1825751070000001,
+"chance": 0.901,
+"status": "open",
+"wick": true,
+"label": "DISTRIBUTION",
+"grade": "shown",
+"phase": "D"
 }
 ]
