@@ -5278,5 +5278,21 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "D"
+},
+{
+"kind": "campaign",
+"key": "6J",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-09T15:12:00.918365+00:00",
+"c": 0.006204000209,
+"target": 0.006188999862,
+"inv": 0.006266999989999999,
+"chance": 0.808,
+"status": "open",
+"wick": true,
+"label": "DISTRIBUTION",
+"grade": "shown",
+"phase": "D"
 }
 ]
