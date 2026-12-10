@@ -5532,5 +5532,34 @@
 "chance": 0.9,
 "status": "hit",
 "grade": "absorption \u2014 heavy effort, closed off the high (supply stopping it)"
+},
+{
+"kind": "touch",
+"key": "6C",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-10T14:30:00+00:00",
+"c": 0.6969500184,
+"target": 0.6984499990999999,
+"inv": 0.6962888347256752,
+"chance": 0.306,
+"status": "miss",
+"grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "campaign",
+"key": "GC",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-10T15:12:01.358082+00:00",
+"c": 3788.800049,
+"target": 3850.6500244999997,
+"inv": 3752.0499265,
+"chance": 0.373,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "B"
 }
 ]
