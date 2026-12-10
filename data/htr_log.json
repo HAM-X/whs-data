@@ -5493,5 +5493,44 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "B"
+},
+{
+"kind": "touch",
+"key": "6C",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-10T13:30:00+00:00",
+"c": 0.6985999942,
+"target": 0.6984499990999999,
+"inv": 0.7005794043681643,
+"chance": 0.93,
+"status": "hit",
+"grade": "absorption \u2014 heavy effort, closed off the high (supply stopping it)"
+},
+{
+"kind": "touch",
+"key": "GC",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-10T13:15:00+00:00",
+"c": 3824.199951,
+"target": 3801.3499755000003,
+"inv": 3834.764445626203,
+"chance": 0.316,
+"status": "hit",
+"grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "touch",
+"key": "GC",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-10T13:30:00+00:00",
+"c": 3807.399902,
+"target": 3801.3499755000003,
+"inv": 3861.964396626203,
+"chance": 0.9,
+"status": "hit",
+"grade": "absorption \u2014 heavy effort, closed off the high (supply stopping it)"
 }
 ]
