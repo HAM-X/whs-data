@@ -5677,5 +5677,21 @@
 "chance": 0.148,
 "status": "open",
 "grade": "demand in control \u2014 wide bar on effort, closed on the high"
+},
+{
+"kind": "campaign",
+"key": "6E",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-11T10:12:00.969856+00:00",
+"c": 1.088099957,
+"target": 1.0933499935,
+"inv": 1.0777500275,
+"chance": 0.663,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "C"
 }
 ]
