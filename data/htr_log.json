@@ -5635,5 +5635,34 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "B"
+},
+{
+"kind": "touch",
+"key": "GC",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-11T06:30:00+00:00",
+"c": 3687.800049,
+"target": 3690.5999755000003,
+"inv": 3666.5940695878676,
+"chance": 0.883,
+"status": "hit",
+"grade": "absorption \u2014 heavy effort, closed off the low (stopping action)"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-11T07:12:00.582180+00:00",
+"c": 1.157799959,
+"target": 1.1600750090000003,
+"inv": 1.154974997,
+"chance": 0.554,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "A"
 }
 ]
