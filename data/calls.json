@@ -1112,11 +1112,12 @@
 "entry": 0.7004500031,
 "stop": 0.7010218625055625,
 "target": 0.6934999823,
-"status": "open",
-"r": 3.88,
-"best": 3.93,
-"held": 16,
+"status": "closed",
+"r": 2.49,
+"best": 4.2,
+"held": 18,
 "inv": 0.7009000182,
-"shadow": true
+"shadow": true,
+"closed": "2026-12-11T15:15:00+00:00"
 }
 ]
