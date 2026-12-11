@@ -5617,7 +5617,23 @@
 "target": 3690.5999755000003,
 "inv": 3673.590531574404,
 "chance": 0.7,
-"status": "open",
+"status": "miss",
 "grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "campaign",
+"key": "6J",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-11T03:12:01.325719+00:00",
+"c": 0.006189499982,
+"target": 0.006169999949000001,
+"inv": 0.006240000016999999,
+"chance": 0.721,
+"status": "open",
+"wick": true,
+"label": "leaning DISTRIBUTION",
+"grade": "lean",
+"phase": "B"
 }
 ]
