@@ -5736,7 +5736,23 @@
 "target": 1.2991000415,
 "inv": 1.2914718316043385,
 "chance": 0.095,
-"status": "open",
+"status": "miss",
 "grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "campaign",
+"key": "GC",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-11T18:12:00.683253+00:00",
+"c": 3741.800049,
+"target": 3813.5001224999996,
+"inv": 3611.9000244999997,
+"chance": 0.644,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "A"
 }
 ]
