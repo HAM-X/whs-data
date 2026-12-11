@@ -5630,7 +5630,7 @@
 "target": 0.006169999949000001,
 "inv": 0.006240000016999999,
 "chance": 0.721,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
@@ -5664,5 +5664,18 @@
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "A"
+},
+{
+"kind": "touch",
+"key": "6C",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-11T08:30:00+00:00",
+"c": 0.700150013,
+"target": 0.6984499990999999,
+"inv": 0.7004452039233834,
+"chance": 0.148,
+"status": "open",
+"grade": "demand in control \u2014 wide bar on effort, closed on the high"
 }
 ]
