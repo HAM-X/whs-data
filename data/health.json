@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-13T22:12:00.809691+00:00",
- "run_local": "Mon 14 Dec 01:12",
+ "run_utc": "2026-12-13T23:12:00.971611+00:00",
+ "run_local": "Mon 14 Dec 02:12",
  "backfill": false,
  "problems": [],
  "symbols": {
@@ -103,12 +103,12 @@
   "DX": {
    "kind": "future",
    "yahoo": "DX-Y.NYB",
-   "bars": 12850,
-   "added": 0,
+   "bars": 12851,
+   "added": 1,
    "revised": 89,
    "first": "2024-10-18T15:00:00+00:00",
-   "last": "2026-12-11T21:00:00+00:00",
-   "last_local": "Sat 12 Dec 00:00",
+   "last": "2026-12-13T22:00:00+00:00",
+   "last_local": "Mon 14 Dec 01:00",
    "error": null,
    "status": "ok"
   },
