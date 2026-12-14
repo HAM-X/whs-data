@@ -5720,7 +5720,7 @@
 "target": 1.1876749395000001,
 "inv": 1.1685749895,
 "chance": 0.349,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
