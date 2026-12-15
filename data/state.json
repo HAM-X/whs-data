@@ -83,7 +83,7 @@
   "GC 5m": "TREND \u2193"
  },
  "watch": {},
- "htr_since": "2026-12-15T15:12:01.146849+00:00",
+ "htr_since": "2026-12-15T15:16:33.028981+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -1022,16 +1022,16 @@
  "camp": {
   "6E|1h": {
    "id": "2026-12-10T20:00:00+00:00",
-   "label": "leaning DISTRIBUTION",
-   "side": -1,
-   "grade": "lean",
+   "label": "BALANCED",
+   "side": 0,
+   "grade": "none",
    "S": 1.07554996,
    "R": 1.089349985,
-   "chance": 0.3297102903799085,
-   "inv": 1.0914199887499998,
+   "chance": 0.3931156827614418,
+   "inv": null,
    "phase": "B",
    "tf": "1h",
-   "tag": "2026-12-10T20:00:00+00:00|leaning DISTRIBUTION"
+   "tag": "2026-12-10T20:00:00+00:00|BALANCED"
   },
   "6B|1h": {
    "id": "2026-12-04T10:00:00+00:00",
@@ -1048,16 +1048,16 @@
   },
   "6B|15m": {
    "id": "2026-12-15T07:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning DISTRIBUTION",
+   "side": -1,
+   "grade": "lean",
    "S": 1.281900048,
    "R": 1.2852,
-   "chance": 0.3257532230771982,
-   "inv": null,
+   "chance": 0.5227223002031682,
+   "inv": 1.2856949927999999,
    "phase": "C",
    "tf": "15m",
-   "tag": "2026-12-15T07:00:00+00:00|BALANCED"
+   "tag": "2026-12-15T07:00:00+00:00|leaning DISTRIBUTION"
   },
   "6A|1d": {
    "id": "2026-05-05T22:00:00+00:00",
@@ -1087,16 +1087,16 @@
   },
   "6N|15m": {
    "id": "2026-12-11T00:15:00+00:00",
-   "label": "leaning DISTRIBUTION",
-   "side": -1,
-   "grade": "lean",
+   "label": "BALANCED",
+   "side": 0,
+   "grade": "none",
    "S": 0.5345000029,
    "R": 0.5422000289,
-   "chance": 0.3636354799321499,
-   "inv": 0.5433550328,
+   "chance": 0.45129658653101057,
+   "inv": null,
    "phase": "B",
    "tf": "15m",
-   "tag": "2026-12-11T00:15:00+00:00|leaning DISTRIBUTION"
+   "tag": "2026-12-11T00:15:00+00:00|BALANCED"
   },
   "6J|1d": {
    "id": "2026-07-22T22:00:00+00:00",
@@ -1165,16 +1165,16 @@
   },
   "6S|15m": {
    "id": "2026-12-11T10:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning DISTRIBUTION",
+   "side": -1,
+   "grade": "lean",
    "S": 1.164299965,
    "R": 1.182899952,
-   "chance": 0.24059141815528656,
-   "inv": null,
+   "chance": 0.2553772349410734,
+   "inv": 1.18568995005,
    "phase": "A",
    "tf": "15m",
-   "tag": "2026-12-11T10:00:00+00:00|BALANCED"
+   "tag": "2026-12-11T10:00:00+00:00|leaning DISTRIBUTION"
   },
   "GC|1d": {
    "id": "2026-03-22T22:00:00+00:00",
@@ -1217,25 +1217,19 @@
   },
   "GC|15m": {
    "id": "2026-12-11T04:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning DISTRIBUTION",
+   "side": -1,
+   "grade": "lean",
    "S": 3662.300049,
    "R": 3770.5,
-   "chance": 0.40619253376556486,
-   "inv": null,
+   "chance": 0.49953800579817254,
+   "inv": 3786.72999265,
    "phase": "B",
    "tf": "15m",
-   "tag": "2026-12-11T04:00:00+00:00|BALANCED"
+   "tag": "2026-12-11T04:00:00+00:00|leaning DISTRIBUTION"
   }
  },
- "camp_pend": {
-  "6E|1h": "2026-12-10T20:00:00+00:00|BALANCED",
-  "6B|15m": "2026-12-15T07:00:00+00:00|leaning DISTRIBUTION",
-  "6N|15m": "2026-12-11T00:15:00+00:00|BALANCED",
-  "6S|15m": "2026-12-11T10:00:00+00:00|leaning DISTRIBUTION",
-  "GC|15m": "2026-12-11T04:00:00+00:00|leaning DISTRIBUTION"
- },
+ "camp_pend": {},
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
   "6C|1h|2026-10-14T14:00:00+00:00|confirm|1": "2026-10-30T10:12:01.287767+00:00",
