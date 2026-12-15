@@ -6119,5 +6119,21 @@
 "chance": 0.264,
 "status": "miss",
 "grade": "absorption \u2014 heavy effort, closed off the high (supply stopping it)"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-15T20:16:52.017450+00:00",
+"c": 1.166149974,
+"target": 1.1921999455,
+"inv": 1.1549999715000001,
+"chance": 0.3,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "A"
 }
 ]
