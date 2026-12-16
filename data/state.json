@@ -80,7 +80,7 @@
   "GC 5m": "TREND \u2193"
  },
  "watch": {},
- "htr_since": "2026-12-16T01:12:00.779630+00:00",
+ "htr_since": "2026-12-16T01:16:02.524392+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -1042,16 +1042,16 @@
   },
   "6S|15m": {
    "id": "2026-12-11T10:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning DISTRIBUTION",
+   "side": -1,
+   "grade": "lean",
    "S": 1.164299965,
    "R": 1.182899952,
-   "chance": 0.2688171368076735,
-   "inv": null,
+   "chance": 0.2836029535934603,
+   "inv": 1.18568995005,
    "phase": "A",
    "tf": "15m",
-   "tag": "2026-12-11T10:00:00+00:00|BALANCED"
+   "tag": "2026-12-11T10:00:00+00:00|leaning DISTRIBUTION"
   },
   "GC|1d": {
    "id": "2026-03-22T22:00:00+00:00",
@@ -1094,21 +1094,21 @@
   },
   "GC|15m": {
    "id": "2026-12-11T04:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning ACCUMULATION",
+   "side": 1,
+   "grade": "lean",
    "S": 3662.300049,
    "R": 3770.5,
-   "chance": 0.4958409200203798,
-   "inv": null,
+   "chance": 0.5254153419163754,
+   "inv": 3646.07005635,
    "phase": "B",
    "tf": "15m",
-   "tag": "2026-12-11T04:00:00+00:00|BALANCED"
+   "tag": "2026-12-11T04:00:00+00:00|leaning ACCUMULATION"
   }
  },
  "camp_pend": {
-  "6S|15m": "2026-12-11T10:00:00+00:00|leaning DISTRIBUTION",
-  "GC|15m": "2026-12-11T04:00:00+00:00|leaning ACCUMULATION"
+  "6N|15m": "2026-12-11T00:15:00+00:00|leaning ACCUMULATION",
+  "6C|1h": "2026-11-23T17:00:00+00:00|leaning ACCUMULATION"
  },
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
