@@ -60,10 +60,10 @@
   "6A 1h": "TREND \u2193",
   "6A 15m": "TREND \u2191",
   "6A 5m": "TREND \u2191",
-  "6N 4h": "NO NEW ENTRIES",
-  "6N 1h": "NO NEW ENTRIES",
-  "6N 15m": "NO NEW ENTRIES",
-  "6N 5m": "NO NEW ENTRIES",
+  "6N 4h": "TREND \u2193",
+  "6N 1h": "TREND \u2193",
+  "6N 15m": "SELL RALLIES",
+  "6N 5m": "TREND \u2191",
   "6J 4h": "SIDEWAYS",
   "6J 1h": "TREND \u2193",
   "6J 15m": "WAIT",
@@ -85,7 +85,7 @@
   "6E 1h": "support@1.07555",
   "6C 1h": "support@0.69585"
  },
- "htr_since": "2026-12-16T22:12:00.655330+00:00",
+ "htr_since": "2026-12-16T23:12:00.790195+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -872,18 +872,7 @@
    "side": -1
   }
  },
- "htr_pending": {
-  "6N|15m|2026-12-11T00:15:00+00:00|B_light|1|2026-12-16T15": {
-   "key": "6N",
-   "tf": "15m",
-   "rid": "2026-12-11T00:15:00+00:00",
-   "fam": "B_light",
-   "name": "ST",
-   "price": 0.534349978,
-   "bar": "2026-12-16T15:30:00+00:00",
-   "side": 1
-  }
- },
+ "htr_pending": {},
  "camp": {
   "6E|1h": {
    "id": "2026-12-10T20:00:00+00:00",
@@ -939,16 +928,16 @@
   },
   "6N|15m": {
    "id": "2026-12-11T00:15:00+00:00",
-   "label": "leaning DISTRIBUTION",
+   "label": "DISTRIBUTION",
    "side": -1,
-   "grade": "lean",
+   "grade": "shown",
    "S": 0.5345000029,
    "R": 0.5422000289,
-   "chance": 0.2435054375141051,
+   "chance": 0.17857142300558626,
    "inv": 0.5433550328,
    "phase": "D",
    "tf": "15m",
-   "tag": "2026-12-11T00:15:00+00:00|leaning DISTRIBUTION"
+   "tag": "2026-12-11T00:15:00+00:00|DISTRIBUTION"
   },
   "6J|1d": {
    "id": "2026-07-22T22:00:00+00:00",
@@ -1068,9 +1057,7 @@
    "tag": "2026-12-11T04:00:00+00:00|leaning DISTRIBUTION"
   }
  },
- "camp_pend": {
-  "6N|15m": "2026-12-11T00:15:00+00:00|DISTRIBUTION"
- },
+ "camp_pend": {},
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
   "6C|1h|2026-10-14T14:00:00+00:00|confirm|1": "2026-10-30T10:12:01.287767+00:00",
