@@ -6613,5 +6613,31 @@
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "A"
+},
+{
+"kind": "touch",
+"key": "6B",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-17T19:30:00+00:00",
+"c": 1.279899955,
+"target": 1.276450038,
+"inv": 1.2802458370422942,
+"chance": 0.091,
+"status": "open",
+"grade": "demand in control \u2014 wide bar on effort, closed on the high"
+},
+{
+"kind": "touch",
+"key": "6S",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-17T19:30:00+00:00",
+"c": 1.165850043,
+"target": 1.1611750125,
+"inv": 1.1661611802685021,
+"chance": 0.062,
+"status": "open",
+"grade": "undecided \u2014 neither a clean test nor a break"
 }
 ]
