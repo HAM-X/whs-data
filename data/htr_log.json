@@ -6438,7 +6438,7 @@
 "target": 0.6415250002999999,
 "inv": 0.6388250290999999,
 "chance": 0.435,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
@@ -6454,7 +6454,7 @@
 "target": 0.6400749981,
 "inv": 0.6387838021095017,
 "chance": 0.129,
-"status": "open",
+"status": "hit",
 "grade": "supply in control \u2014 wide bar on effort, closed on the low"
 }
 ]
