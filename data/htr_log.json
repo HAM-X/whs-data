@@ -6624,7 +6624,7 @@
 "target": 1.276450038,
 "inv": 1.2802458370422942,
 "chance": 0.091,
-"status": "open",
+"status": "miss",
 "grade": "demand in control \u2014 wide bar on effort, closed on the high"
 },
 {
@@ -6637,7 +6637,39 @@
 "target": 1.1611750125,
 "inv": 1.1661611802685021,
 "chance": 0.062,
-"status": "open",
+"status": "miss",
 "grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-17T21:12:01.554787+00:00",
+"c": 1.166100025,
+"target": 1.1971499325000001,
+"inv": 1.1401500105,
+"chance": 0.455,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "B"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-17T21:12:01.554787+00:00",
+"c": 1.166100025,
+"target": 1.1698250774999999,
+"inv": 1.1525249475000001,
+"chance": 0.785,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "D"
 }
 ]
