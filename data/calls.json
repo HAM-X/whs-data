@@ -1245,11 +1245,12 @@
 "entry": 1.277699947,
 "stop": 1.2770179004476696,
 "target": 1.2868000279999998,
-"status": "open",
+"status": "closed",
 "r": -0.05,
-"best": 0.0,
-"held": 0,
+"best": 1.03,
+"held": 4,
 "inv": 1.277099967,
-"shadow": true
+"shadow": true,
+"closed": "2026-12-18T21:20:00+00:00"
 }
 ]
