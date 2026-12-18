@@ -6512,7 +6512,7 @@
 "target": 1.16869998,
 "inv": 1.15289998,
 "chance": 0.671,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
