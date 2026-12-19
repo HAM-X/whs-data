@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-19T03:12:01.526434+00:00",
- "run_local": "Sat 19 Dec 06:12",
+ "run_utc": "2026-12-19T04:12:00.883681+00:00",
+ "run_local": "Sat 19 Dec 07:12",
  "backfill": false,
  "problems": [],
  "symbols": {
@@ -105,7 +105,7 @@
    "yahoo": "DX-Y.NYB",
    "bars": 12970,
    "added": 0,
-   "revised": 113,
+   "revised": 96,
    "first": "2024-10-18T15:00:00+00:00",
    "last": "2026-12-18T21:00:00+00:00",
    "last_local": "Sat 19 Dec 00:00",
