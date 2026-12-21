@@ -6799,5 +6799,34 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "B"
+},
+{
+"kind": "touch",
+"key": "6S",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-21T00:30:00+00:00",
+"c": 1.165449977,
+"target": 1.1611750125,
+"inv": 1.1656227915391215,
+"chance": 0.039,
+"status": "miss",
+"grade": "demand in control \u2014 wide bar on effort, closed on the high"
+},
+{
+"kind": "campaign",
+"key": "6B",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-21T01:12:00.984087+00:00",
+"c": 1.279700041,
+"target": 1.2852000599999998,
+"inv": 1.274399936,
+"chance": 0.491,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "A"
 }
 ]
