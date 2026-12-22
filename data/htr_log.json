@@ -7174,5 +7174,21 @@
 "label": "ACCUMULATION",
 "grade": "shown",
 "phase": "D"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-22T22:12:01.018020+00:00",
+"c": 1.167649984,
+"target": 1.1971499325000001,
+"inv": 1.1401500105,
+"chance": 0.482,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "B"
 }
 ]
