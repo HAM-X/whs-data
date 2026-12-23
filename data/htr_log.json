@@ -7280,5 +7280,34 @@
 "label": "DISTRIBUTION",
 "grade": "shown",
 "phase": "C"
+},
+{
+"kind": "touch",
+"key": "6B",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-23T10:45:00+00:00",
+"c": 1.277099967,
+"target": 1.279550016,
+"inv": 1.276187648857271,
+"chance": 0.271,
+"status": "open",
+"grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "campaign",
+"key": "6E",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-23T11:12:01.368202+00:00",
+"c": 1.072000027,
+"target": 1.077424884,
+"inv": 1.0709251160000002,
+"chance": 0.165,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "D"
 }
 ]
