@@ -7235,5 +7235,18 @@
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "C"
+},
+{
+"kind": "touch",
+"key": "6B",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-23T05:45:00+00:00",
+"c": 1.276800036,
+"target": 1.279550016,
+"inv": 1.2763212882903998,
+"chance": 0.148,
+"status": "open",
+"grade": "supply in control \u2014 wide bar on effort, closed on the low"
 }
 ]
