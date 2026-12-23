@@ -7248,5 +7248,21 @@
 "chance": 0.148,
 "status": "open",
 "grade": "supply in control \u2014 wide bar on effort, closed on the low"
+},
+{
+"kind": "campaign",
+"key": "6B",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-23T08:12:00.675384+00:00",
+"c": 1.277400017,
+"target": 1.2760500305,
+"inv": 1.2846500284999998,
+"chance": 0.843,
+"status": "open",
+"wick": true,
+"label": "DISTRIBUTION",
+"grade": "shown",
+"phase": "C"
 }
 ]
