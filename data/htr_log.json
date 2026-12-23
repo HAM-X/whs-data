@@ -7203,5 +7203,21 @@
 "chance": 0.164,
 "status": "open",
 "grade": "no supply \u2014 the test passed"
+},
+{
+"kind": "campaign",
+"key": "6B",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-23T03:18:47.169909+00:00",
+"c": 1.278800011,
+"target": 1.2846500284999998,
+"inv": 1.2760500305,
+"chance": 0.32,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "D"
 }
 ]
