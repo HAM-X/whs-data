@@ -7304,10 +7304,26 @@
 "target": 1.077424884,
 "inv": 1.0709251160000002,
 "chance": 0.165,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "D"
+},
+{
+"kind": "campaign",
+"key": "6A",
+"tf": "15m",
+"side": 1,
+"t": "2026-12-23T13:12:01.372988+00:00",
+"c": 0.6489499807,
+"target": 0.6498999595500001,
+"inv": 0.64750003815,
+"chance": 0.604,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "A"
 }
 ]
