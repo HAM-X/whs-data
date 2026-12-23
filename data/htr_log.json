@@ -7264,5 +7264,21 @@
 "label": "DISTRIBUTION",
 "grade": "shown",
 "phase": "C"
+},
+{
+"kind": "campaign",
+"key": "6E",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-23T08:17:34.698453+00:00",
+"c": 1.071949959,
+"target": 1.0709251160000002,
+"inv": 1.077424884,
+"chance": 0.842,
+"status": "open",
+"wick": true,
+"label": "DISTRIBUTION",
+"grade": "shown",
+"phase": "C"
 }
 ]
