@@ -64,10 +64,10 @@
   "6E 4h": "TREND \u2193",
   "6E 1h": "SELL RALLIES",
   "6E 15m": "TREND \u2191",
-  "6E 5m": "TREND \u2191",
+  "6E 5m": "WAIT",
   "6B 4h": "TREND \u2193",
   "6B 1h": "WATCH",
-  "6B 15m": "SELL ZONE",
+  "6B 15m": "WAIT",
   "6B 5m": "TREND \u2191",
   "6A 4h": "TREND \u2193",
   "6A 1h": "WAIT",
@@ -76,7 +76,7 @@
   "6N 4h": "TREND \u2193",
   "6N 1h": "WAIT",
   "6N 15m": "TREND \u2191",
-  "6N 5m": "TREND \u2191",
+  "6N 5m": "WAIT",
   "6J 4h": "SIDEWAYS",
   "6J 1h": "TREND \u2193",
   "6J 15m": "WAIT",
@@ -92,10 +92,10 @@
   "GC 4h": "WAIT",
   "GC 1h": "TREND \u2191",
   "GC 15m": "TREND \u2191",
-  "GC 5m": "TREND \u2191"
+  "GC 5m": "TREND \u2193"
  },
  "watch": {},
- "htr_since": "2026-12-24T16:12:00.974137+00:00",
+ "htr_since": "2026-12-24T17:12:01.493490+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -1127,16 +1127,16 @@
   },
   "6J|15m": {
    "id": "2026-12-18T06:00:00+00:00",
-   "label": "leaning ACCUMULATION",
-   "side": 1,
-   "grade": "lean",
+   "label": "BALANCED",
+   "side": 0,
+   "grade": "none",
    "S": 0.00621900009,
    "R": 0.00626750011,
    "chance": 0.26030695451259334,
-   "inv": 0.0062117250870000005,
+   "inv": null,
    "phase": "A",
    "tf": "15m",
-   "tag": "2026-12-18T06:00:00+00:00|leaning ACCUMULATION"
+   "tag": "2026-12-18T06:00:00+00:00|BALANCED"
   },
   "6S|1h": {
    "id": "2026-12-10T20:00:00+00:00",
@@ -1178,9 +1178,7 @@
    "tag": "2026-11-25T15:00:00+00:00|leaning DISTRIBUTION"
   }
  },
- "camp_pend": {
-  "6J|15m": "2026-12-18T06:00:00+00:00|BALANCED"
- },
+ "camp_pend": {},
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
   "6C|1h|2026-10-14T14:00:00+00:00|confirm|1": "2026-10-30T10:12:01.287767+00:00",
