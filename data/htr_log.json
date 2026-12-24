@@ -6528,7 +6528,7 @@
 "target": 1.282950044,
 "inv": 1.269950032,
 "chance": 0.688,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
@@ -6576,7 +6576,7 @@
 "target": 1.269950032,
 "inv": 1.282950044,
 "chance": 0.565,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
@@ -6682,7 +6682,7 @@
 "target": 1.282950044,
 "inv": 1.269950032,
 "chance": 0.819,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
@@ -7444,5 +7444,18 @@
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "A"
+},
+{
+"kind": "touch",
+"key": "6B",
+"tf": "1h",
+"side": -1,
+"t": "2026-12-24T15:15:00+00:00",
+"c": 1.281800032,
+"target": 1.279550016,
+"inv": 1.2833778862346963,
+"chance": 0.412,
+"status": "open",
+"grade": "undecided \u2014 neither a clean test nor a break"
 }
 ]
