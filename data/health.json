@@ -1,31 +1,31 @@
 {
- "run_utc": "2026-12-25T19:12:00.603669+00:00",
- "run_local": "Fri 25 Dec 22:12",
+ "run_utc": "2026-12-25T20:12:01.233185+00:00",
+ "run_local": "Fri 25 Dec 23:12",
  "backfill": false,
  "problems": [
   {
    "key": "EURUSD:stale",
    "sym": "EURUSD",
-   "text": "EURUSD: newest bar is 11h behind",
-   "lag": 11.0
+   "text": "EURUSD: newest bar is 12h behind",
+   "lag": 12.0
   },
   {
    "key": "GBPUSD:stale",
    "sym": "GBPUSD",
-   "text": "GBPUSD: newest bar is 9h behind",
-   "lag": 9.0
+   "text": "GBPUSD: newest bar is 10h behind",
+   "lag": 10.0
   },
   {
    "key": "USDJPY:stale",
    "sym": "USDJPY",
-   "text": "USDJPY: newest bar is 10h behind",
-   "lag": 10.0
+   "text": "USDJPY: newest bar is 11h behind",
+   "lag": 11.0
   },
   {
    "key": "USDCHF:stale",
    "sym": "USDCHF",
-   "text": "USDCHF: newest bar is 11h behind",
-   "lag": 11.0
+   "text": "USDCHF: newest bar is 12h behind",
+   "lag": 12.0
   },
   {
    "key": "ALL:stale",
@@ -174,12 +174,12 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13570,
+   "bars": 13571,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T18:00:00+00:00",
-   "last_local": "Fri 25 Dec 21:00",
+   "last": "2026-12-25T19:00:00+00:00",
+   "last_local": "Fri 25 Dec 22:00",
    "error": null,
    "status": "ok"
   },
@@ -187,7 +187,7 @@
    "kind": "spot",
    "yahoo": "NZDUSD=X",
    "bars": 13567,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-12-25T18:00:00+00:00",
@@ -210,12 +210,12 @@
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13572,
+   "bars": 13573,
    "added": 1,
-   "revised": 114,
+   "revised": 115,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T18:00:00+00:00",
-   "last_local": "Fri 25 Dec 21:00",
+   "last": "2026-12-25T19:00:00+00:00",
+   "last_local": "Fri 25 Dec 22:00",
    "error": null,
    "status": "ok"
   },
