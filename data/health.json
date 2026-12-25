@@ -1,8 +1,20 @@
 {
- "run_utc": "2026-12-25T10:16:49.891086+00:00",
- "run_local": "Fri 25 Dec 13:16",
+ "run_utc": "2026-12-25T11:12:00.870702+00:00",
+ "run_local": "Fri 25 Dec 14:12",
  "backfill": false,
  "problems": [
+  {
+   "key": "EURUSD:stale",
+   "sym": "EURUSD",
+   "text": "EURUSD: newest bar is 3h behind",
+   "lag": 3.0
+  },
+  {
+   "key": "USDCHF:stale",
+   "sym": "USDCHF",
+   "text": "USDCHF: newest bar is 3h behind",
+   "lag": 3.0
+  },
   {
    "key": "ALL:stale",
    "sym": "ALL",
@@ -133,7 +145,7 @@
    "last": "2026-12-25T07:00:00+00:00",
    "last_local": "Fri 25 Dec 10:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "GBPUSD": {
    "kind": "spot",
@@ -150,24 +162,24 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13561,
-   "added": 0,
+   "bars": 13562,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T09:00:00+00:00",
-   "last_local": "Fri 25 Dec 12:00",
+   "last": "2026-12-25T10:00:00+00:00",
+   "last_local": "Fri 25 Dec 13:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13561,
-   "added": 0,
+   "bars": 13562,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T08:00:00+00:00",
-   "last_local": "Fri 25 Dec 11:00",
+   "last": "2026-12-25T10:00:00+00:00",
+   "last_local": "Fri 25 Dec 13:00",
    "error": null,
    "status": "ok"
   },
@@ -186,12 +198,12 @@
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13563,
-   "added": 0,
+   "bars": 13564,
+   "added": 1,
    "revised": 106,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T09:00:00+00:00",
-   "last_local": "Fri 25 Dec 12:00",
+   "last": "2026-12-25T10:00:00+00:00",
+   "last_local": "Fri 25 Dec 13:00",
    "error": null,
    "status": "ok"
   },
@@ -205,7 +217,7 @@
    "last": "2026-12-25T07:00:00+00:00",
    "last_local": "Fri 25 Dec 10:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "XAUUSD": {
    "kind": "spot",
