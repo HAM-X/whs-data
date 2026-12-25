@@ -1,31 +1,31 @@
 {
- "run_utc": "2026-12-25T21:12:01.266010+00:00",
- "run_local": "Sat 26 Dec 00:12",
+ "run_utc": "2026-12-25T22:12:01.485873+00:00",
+ "run_local": "Sat 26 Dec 01:12",
  "backfill": false,
  "problems": [
   {
    "key": "EURUSD:stale",
    "sym": "EURUSD",
-   "text": "EURUSD: newest bar is 13h behind",
-   "lag": 13.0
+   "text": "EURUSD: newest bar is 14h behind",
+   "lag": 14.0
   },
   {
    "key": "GBPUSD:stale",
    "sym": "GBPUSD",
-   "text": "GBPUSD: newest bar is 11h behind",
-   "lag": 11.0
+   "text": "GBPUSD: newest bar is 12h behind",
+   "lag": 12.0
   },
   {
    "key": "USDJPY:stale",
    "sym": "USDJPY",
-   "text": "USDJPY: newest bar is 12h behind",
-   "lag": 12.0
+   "text": "USDJPY: newest bar is 13h behind",
+   "lag": 13.0
   },
   {
    "key": "USDCHF:stale",
    "sym": "USDCHF",
-   "text": "USDCHF: newest bar is 13h behind",
-   "lag": 13.0
+   "text": "USDCHF: newest bar is 14h behind",
+   "lag": 14.0
   },
   {
    "key": "ALL:stale",
@@ -174,24 +174,24 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13572,
+   "bars": 13573,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T20:00:00+00:00",
-   "last_local": "Fri 25 Dec 23:00",
+   "last": "2026-12-25T21:00:00+00:00",
+   "last_local": "Sat 26 Dec 00:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13568,
+   "bars": 13569,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T20:00:00+00:00",
-   "last_local": "Fri 25 Dec 23:00",
+   "last": "2026-12-25T21:00:00+00:00",
+   "last_local": "Sat 26 Dec 00:00",
    "error": null,
    "status": "ok"
   },
@@ -210,12 +210,12 @@
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13574,
+   "bars": 13575,
    "added": 1,
-   "revised": 116,
+   "revised": 117,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T20:00:00+00:00",
-   "last_local": "Fri 25 Dec 23:00",
+   "last": "2026-12-25T21:00:00+00:00",
+   "last_local": "Sat 26 Dec 00:00",
    "error": null,
    "status": "ok"
   },
