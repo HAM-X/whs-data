@@ -1,19 +1,25 @@
 {
- "run_utc": "2026-12-25T11:12:00.870702+00:00",
- "run_local": "Fri 25 Dec 14:12",
+ "run_utc": "2026-12-25T12:12:00.940979+00:00",
+ "run_local": "Fri 25 Dec 15:12",
  "backfill": false,
  "problems": [
   {
    "key": "EURUSD:stale",
    "sym": "EURUSD",
-   "text": "EURUSD: newest bar is 3h behind",
+   "text": "EURUSD: newest bar is 4h behind",
+   "lag": 4.0
+  },
+  {
+   "key": "USDJPY:stale",
+   "sym": "USDJPY",
+   "text": "USDJPY: newest bar is 3h behind",
    "lag": 3.0
   },
   {
    "key": "USDCHF:stale",
    "sym": "USDCHF",
-   "text": "USDCHF: newest bar is 3h behind",
-   "lag": 3.0
+   "text": "USDCHF: newest bar is 4h behind",
+   "lag": 4.0
   },
   {
    "key": "ALL:stale",
@@ -162,24 +168,24 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13562,
+   "bars": 13563,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T10:00:00+00:00",
-   "last_local": "Fri 25 Dec 13:00",
+   "last": "2026-12-25T11:00:00+00:00",
+   "last_local": "Fri 25 Dec 14:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13562,
+   "bars": 13563,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T10:00:00+00:00",
-   "last_local": "Fri 25 Dec 13:00",
+   "last": "2026-12-25T11:00:00+00:00",
+   "last_local": "Fri 25 Dec 14:00",
    "error": null,
    "status": "ok"
   },
@@ -193,17 +199,17 @@
    "last": "2026-12-25T08:00:00+00:00",
    "last_local": "Fri 25 Dec 11:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13564,
+   "bars": 13565,
    "added": 1,
-   "revised": 106,
+   "revised": 107,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2026-12-25T10:00:00+00:00",
-   "last_local": "Fri 25 Dec 13:00",
+   "last": "2026-12-25T11:00:00+00:00",
+   "last_local": "Fri 25 Dec 14:00",
    "error": null,
    "status": "ok"
   },
