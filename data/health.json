@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-25T00:12:01.850026+00:00",
- "run_local": "Fri 25 Dec 03:12",
+ "run_utc": "2026-12-25T00:19:36.219820+00:00",
+ "run_local": "Fri 25 Dec 03:19",
  "backfill": false,
  "problems": [
   {
@@ -164,7 +164,7 @@
    "yahoo": "NZDUSD=X",
    "bars": 13551,
    "added": 0,
-   "revised": 1,
+   "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-12-24T22:00:00+00:00",
    "last_local": "Fri 25 Dec 01:00",
