@@ -1,9 +1,9 @@
 {
  "problems": {
-  "EURUSD:stale": "EURUSD: newest bar is 6h behind",
-  "GBPUSD:stale": "GBPUSD: newest bar is 4h behind",
-  "USDJPY:stale": "USDJPY: newest bar is 5h behind",
-  "USDCHF:stale": "USDCHF: newest bar is 6h behind",
+  "EURUSD:stale": "EURUSD: newest bar is 7h behind",
+  "GBPUSD:stale": "GBPUSD: newest bar is 5h behind",
+  "USDJPY:stale": "USDJPY: newest bar is 6h behind",
+  "USDCHF:stale": "USDCHF: newest bar is 7h behind",
   "ALL:stale": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage",
   "ALL:gaps": "8 of 9 futures missing hours at once \u2014 exchange holiday or Yahoo outage"
  },
@@ -97,7 +97,7 @@
  "watch": {
   "6N 1h": "resistance@0.5409"
  },
- "htr_since": "2026-12-25T14:12:01.184358+00:00",
+ "htr_since": "2026-12-25T15:12:01.324152+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
