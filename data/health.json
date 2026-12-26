@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-26T00:12:01.175792+00:00",
- "run_local": "Sat 26 Dec 03:12",
+ "run_utc": "2026-12-26T01:12:01.428274+00:00",
+ "run_local": "Sat 26 Dec 04:12",
  "backfill": false,
  "problems": [
   {
@@ -146,7 +146,7 @@
    "kind": "spot",
    "yahoo": "AUDUSD=X",
    "bars": 13575,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-12-25T23:00:00+00:00",
@@ -182,8 +182,8 @@
    "kind": "spot",
    "yahoo": "CAD=X",
    "bars": 13577,
-   "added": 1,
-   "revised": 119,
+   "added": 0,
+   "revised": 120,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2026-12-25T23:00:00+00:00",
    "last_local": "Sat 26 Dec 02:00",
