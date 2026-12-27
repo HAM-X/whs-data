@@ -1,8 +1,25 @@
 {
- "run_utc": "2026-12-27T22:16:03.832643+00:00",
- "run_local": "Mon 28 Dec 01:16",
+ "run_utc": "2026-12-27T23:12:00.725589+00:00",
+ "run_local": "Mon 28 Dec 02:12",
  "backfill": false,
  "problems": [
+  {
+   "key": "USDJPY:stale",
+   "sym": "USDJPY",
+   "text": "USDJPY: newest bar is 13h behind",
+   "lag": 13.0
+  },
+  {
+   "key": "USDCHF:stale",
+   "sym": "USDCHF",
+   "text": "USDCHF: newest bar is 14h behind",
+   "lag": 14.0
+  },
+  {
+   "key": "ALL:stale",
+   "sym": "ALL",
+   "text": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
+  },
   {
    "key": "ALL:gaps",
    "sym": "ALL",
@@ -39,7 +56,7 @@
    "yahoo": "6A=F",
    "bars": 12512,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "first": "2024-10-18T14:00:00+00:00",
    "last": "2026-12-24T18:00:00+00:00",
    "last_local": "Thu 24 Dec 21:00",
@@ -51,7 +68,7 @@
    "yahoo": "6N=F",
    "bars": 12514,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "first": "2024-10-18T14:00:00+00:00",
    "last": "2026-12-24T18:00:00+00:00",
    "last_local": "Thu 24 Dec 21:00",
@@ -63,7 +80,7 @@
    "yahoo": "6J=F",
    "bars": 12512,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "first": "2024-10-18T14:00:00+00:00",
    "last": "2026-12-24T18:00:00+00:00",
    "last_local": "Thu 24 Dec 21:00",
@@ -75,7 +92,7 @@
    "yahoo": "6C=F",
    "bars": 12516,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "first": "2024-10-18T14:00:00+00:00",
    "last": "2026-12-24T18:00:00+00:00",
    "last_local": "Thu 24 Dec 21:00",
@@ -116,7 +133,7 @@
    "last": "2026-12-24T18:00:00+00:00",
    "last_local": "Thu 24 Dec 21:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "EURUSD": {
    "kind": "spot",
@@ -176,7 +193,7 @@
    "last": "2026-12-25T08:00:00+00:00",
    "last_local": "Fri 25 Dec 11:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "USDCAD": {
    "kind": "spot",
@@ -200,7 +217,7 @@
    "last": "2026-12-25T07:00:00+00:00",
    "last_local": "Fri 25 Dec 10:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "XAUUSD": {
    "kind": "spot",
