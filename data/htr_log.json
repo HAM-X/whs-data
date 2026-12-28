@@ -5588,7 +5588,7 @@
 "target": 0.69110003115,
 "inv": 0.71009996535,
 "chance": 0.737,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
