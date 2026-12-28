@@ -1,9 +1,12 @@
 {
  "problems": {
-  "USDJPY:stale": "USDJPY: newest bar is 13h behind",
-  "USDCHF:stale": "USDCHF: newest bar is 14h behind",
-  "ALL:stale": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage",
-  "ALL:gaps": "8 of 9 futures missing hours at once \u2014 exchange holiday or Yahoo outage"
+  "EURUSD:stale": "EURUSD: newest bar is 49h behind",
+  "GBPUSD:stale": "GBPUSD: newest bar is 49h behind",
+  "AUDUSD:stale": "AUDUSD: newest bar is 48h behind",
+  "NZDUSD:stale": "NZDUSD: newest bar is 49h behind",
+  "USDJPY:stale": "USDJPY: newest bar is 63h behind",
+  "USDCAD:stale": "USDCAD: newest bar is 48h behind",
+  "USDCHF:stale": "USDCHF: newest bar is 64h behind"
  },
  "last_ok_day": "2026-12-24",
  "last_brief_day": "2026-12-25",
@@ -62,7 +65,7 @@
   "6E 4h": "TREND \u2193",
   "6E 1h": "SELL RALLIES",
   "6E 15m": "TREND \u2191",
-  "6E 5m": "WAIT",
+  "6E 5m": "TREND \u2193",
   "6B 4h": "TREND \u2193",
   "6B 1h": "WATCH",
   "6B 15m": "WAIT",
@@ -70,7 +73,7 @@
   "6A 4h": "TREND \u2193",
   "6A 1h": "WAIT",
   "6A 15m": "TREND \u2191",
-  "6A 5m": "TREND \u2193",
+  "6A 5m": "WAIT",
   "6N 4h": "TREND \u2193",
   "6N 1h": "WAIT",
   "6N 15m": "TREND \u2191",
@@ -92,10 +95,8 @@
   "GC 15m": "TREND \u2191",
   "GC 5m": "WAIT"
  },
- "watch": {
-  "6N 1h": "resistance@0.5409"
- },
- "htr_since": "2026-12-27T23:12:00.725589+00:00",
+ "watch": {},
+ "htr_since": "2026-12-28T00:12:01.125117+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -695,6 +696,16 @@
    "bar": "2026-12-22T10:00:00+00:00",
    "side": -1
   },
+  "6N|1h|2026-12-18T06:00:00+00:00|B_light|-1|2026-12-22T15": {
+   "key": "6N",
+   "tf": "1h",
+   "rid": "2026-12-18T06:00:00+00:00",
+   "fam": "B_light",
+   "name": "UT",
+   "price": 0.540899992,
+   "bar": "2026-12-22T15:00:00+00:00",
+   "side": -1
+  },
   "6N|1h|2026-12-18T06:00:00+00:00|B_heavy|-1|2026-12-23T02": {
    "key": "6N",
    "tf": "1h",
@@ -704,6 +715,16 @@
    "price": 0.5404000282,
    "bar": "2026-12-23T02:00:00+00:00",
    "side": -1
+  },
+  "6N|1h|2026-12-18T06:00:00+00:00|BO|1|2026-12-24T18": {
+   "key": "6N",
+   "tf": "1h",
+   "rid": "2026-12-18T06:00:00+00:00",
+   "fam": "BO",
+   "name": "SOS",
+   "price": 0.5411000252,
+   "bar": "2026-12-24T18:00:00+00:00",
+   "side": 1
   },
   "6N|1h|2026-12-22T15:00:00+00:00|AR|0|2026-12-23T14": {
    "key": "6N",
@@ -1005,7 +1026,7 @@
    "grade": "shown",
    "S": 1.07554996,
    "R": 1.089349985,
-   "chance": 0.2119567718174411,
+   "chance": 0.17028974585190484,
    "inv": 1.0914199887499998,
    "phase": "D",
    "tf": "1h",
@@ -1031,7 +1052,7 @@
    "grade": "none",
    "S": 1.276600003,
    "R": 1.282500029,
-   "chance": 0.6313569635116838,
+   "chance": 0.47881009337924885,
    "inv": null,
    "phase": "C",
    "tf": "1h",
@@ -1044,7 +1065,7 @@
    "grade": "none",
    "S": 1.27820003,
    "R": 1.282500029,
-   "chance": 0.5872099621418456,
+   "chance": 0.37790049486057287,
    "inv": null,
    "phase": "C",
    "tf": "15m",
@@ -1096,7 +1117,7 @@
    "grade": "none",
    "S": 0.5376499891,
    "R": 0.540899992,
-   "chance": 0.7807743110013753,
+   "chance": 0.6961541249701579,
    "inv": null,
    "phase": "A",
    "tf": "1h",
@@ -1109,7 +1130,7 @@
    "grade": "none",
    "S": 0.006122999825,
    "R": 0.006463000085,
-   "chance": 0.3911767523354247,
+   "chance": 0.38823555605516213,
    "inv": null,
    "phase": "B",
    "tf": "1d",
@@ -1122,7 +1143,7 @@
    "grade": "none",
    "S": 0.00621900009,
    "R": 0.00626750011,
-   "chance": 0.25,
+   "chance": 0.22938129716234504,
    "inv": null,
    "phase": "A",
    "tf": "15m",
@@ -1135,7 +1156,7 @@
    "grade": "none",
    "S": 1.154399991,
    "R": 1.182899952,
-   "chance": 0.55263306325226,
+   "chance": 0.5350883550331855,
    "inv": null,
    "phase": "B",
    "tf": "1h",
@@ -1161,14 +1182,16 @@
    "grade": "lean",
    "S": 3453.800049,
    "R": 3881.199951,
-   "chance": 0.4756667597457709,
+   "chance": 0.46326636733763205,
    "inv": 3945.3099363,
    "phase": "B",
    "tf": "4h",
    "tag": "2026-11-25T15:00:00+00:00|leaning DISTRIBUTION"
   }
  },
- "camp_pend": {},
+ "camp_pend": {
+  "6A|1h": "2026-12-16T18:00:00+00:00|BALANCED"
+ },
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
   "6C|1h|2026-10-14T14:00:00+00:00|confirm|1": "2026-10-30T10:12:01.287767+00:00",
