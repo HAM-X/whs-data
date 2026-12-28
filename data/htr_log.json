@@ -7502,5 +7502,18 @@
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
 "phase": "C"
+},
+{
+"kind": "touch",
+"key": "6B",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-28T07:15:00+00:00",
+"c": 1.277799964,
+"target": 1.279550016,
+"inv": 1.2761417743822845,
+"chance": 0.487,
+"status": "open",
+"grade": "absorption \u2014 heavy effort, closed off the low (stopping action)"
 }
 ]
