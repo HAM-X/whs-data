@@ -7484,7 +7484,7 @@
 "target": 1.279550016,
 "inv": 1.276264402682175,
 "chance": 0.133,
-"status": "open",
+"status": "hit",
 "grade": "undecided \u2014 neither a clean test nor a break"
 },
 {
@@ -7513,7 +7513,7 @@
 "target": 1.279550016,
 "inv": 1.2761417743822845,
 "chance": 0.487,
-"status": "open",
+"status": "hit",
 "grade": "absorption \u2014 heavy effort, closed off the low (stopping action)"
 },
 {
