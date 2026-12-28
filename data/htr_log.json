@@ -7531,5 +7531,34 @@
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "B"
+},
+{
+"kind": "touch",
+"key": "6B",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-28T17:15:00+00:00",
+"c": 1.276600003,
+"target": 1.279550016,
+"inv": 1.2762284862018405,
+"chance": 0.112,
+"status": "open",
+"grade": "undecided \u2014 neither a clean test nor a break"
+},
+{
+"kind": "campaign",
+"key": "6B",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-28T18:12:00.763494+00:00",
+"c": 1.27670002,
+"target": 1.2723000045000001,
+"inv": 1.2867000105,
+"chance": 0.694,
+"status": "open",
+"wick": true,
+"label": "leaning DISTRIBUTION",
+"grade": "lean",
+"phase": "A"
 }
 ]
