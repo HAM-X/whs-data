@@ -7526,7 +7526,7 @@
 "target": 1.1703999644999998,
 "inv": 1.1645999545,
 "chance": 0.5,
-"status": "open",
+"status": "miss",
 "wick": true,
 "label": "leaning ACCUMULATION",
 "grade": "lean",
@@ -7624,5 +7624,37 @@
 "label": "leaning ACCUMULATION",
 "grade": "lean",
 "phase": "B"
+},
+{
+"kind": "campaign",
+"key": "6N",
+"tf": "1h",
+"side": 1,
+"t": "2026-12-29T14:12:00.996848+00:00",
+"c": 0.538500011,
+"target": 0.54252499345,
+"inv": 0.5360249876499998,
+"chance": 0.381,
+"status": "open",
+"wick": true,
+"label": "leaning ACCUMULATION",
+"grade": "lean",
+"phase": "B"
+},
+{
+"kind": "campaign",
+"key": "6S",
+"tf": "15m",
+"side": -1,
+"t": "2026-12-29T14:12:00.996848+00:00",
+"c": 1.165500045,
+"target": 1.163499951,
+"inv": 1.1708999870000003,
+"chance": 0.73,
+"status": "open",
+"wick": true,
+"label": "leaning DISTRIBUTION",
+"grade": "lean",
+"phase": "D"
 }
 ]
