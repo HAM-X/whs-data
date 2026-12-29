@@ -3,8 +3,6 @@
  "last_ok_day": "2026-12-28",
  "last_brief_day": "2026-12-28",
  "news_alerted": [
-  "AUD|Cash Rate|2026-12-08T03:30:00+00:00",
-  "AUD|RBA Rate Statement|2026-12-08T03:30:00+00:00",
   "AUD|RBA Press Conference|2026-12-08T04:30:00+00:00",
   "NZD|Official Cash Rate|2026-12-09T01:00:00+00:00",
   "NZD|RBNZ Monetary Policy Statement|2026-12-09T01:00:00+00:00",
@@ -56,7 +54,7 @@
   "6E 4h": "TREND \u2193",
   "6E 1h": "SELL RALLIES",
   "6E 15m": "TREND \u2191",
-  "6E 5m": "SIDEWAYS",
+  "6E 5m": "TREND \u2193",
   "6B 4h": "TREND \u2193",
   "6B 1h": "WATCH",
   "6B 15m": "WAIT",
@@ -67,12 +65,12 @@
   "6A 5m": "WAIT",
   "6N 4h": "TREND \u2193",
   "6N 1h": "WAIT",
-  "6N 15m": "TREND \u2191",
+  "6N 15m": "TREND \u2193",
   "6N 5m": "TREND \u2193",
   "6J 4h": "SIDEWAYS",
   "6J 1h": "TREND \u2193",
   "6J 15m": "TREND \u2193",
-  "6J 5m": "WAIT",
+  "6J 5m": "TREND \u2193",
   "6C 4h": "SIDEWAYS",
   "6C 1h": "TREND \u2193",
   "6C 15m": "TREND \u2193",
@@ -87,7 +85,7 @@
   "GC 5m": "WAIT"
  },
  "watch": {},
- "htr_since": "2026-12-29T03:12:01.314045+00:00",
+ "htr_since": "2026-12-29T04:12:01.375772+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -878,18 +876,7 @@
    "side": -1
   }
  },
- "htr_pending": {
-  "6S|15m|2026-12-28T08:45:00+00:00|Spring|1|2026-12-28T17": {
-   "key": "6S",
-   "tf": "15m",
-   "rid": "2026-12-28T08:45:00+00:00",
-   "fam": "Spring",
-   "name": "Spring #3",
-   "price": 1.166900039,
-   "bar": "2026-12-28T17:30:00+00:00",
-   "side": 1
-  }
- },
+ "htr_pending": {},
  "camp": {
   "6E|1h": {
    "id": "2026-12-10T20:00:00+00:00",
@@ -898,7 +885,7 @@
    "grade": "shown",
    "S": 1.07554996,
    "R": 1.089349985,
-   "chance": 0.06884108905599931,
+   "chance": 0.05072648419115017,
    "inv": 1.0914199887499998,
    "phase": "D",
    "tf": "1h",
@@ -924,7 +911,7 @@
    "grade": "lean",
    "S": 1.276600003,
    "R": 1.282500029,
-   "chance": 0.42796455473246486,
+   "chance": 0.37711901608569964,
    "inv": 1.2833850328999998,
    "phase": "C",
    "tf": "1h",
@@ -963,7 +950,7 @@
    "grade": "none",
    "S": 0.6470000148,
    "R": 0.6518999934,
-   "chance": 0.6020399456438426,
+   "chance": 0.5816343871379327,
    "inv": null,
    "phase": "A",
    "tf": "4h",
@@ -971,16 +958,16 @@
   },
   "6A|1h": {
    "id": "2026-12-16T18:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning DISTRIBUTION",
+   "side": -1,
+   "grade": "lean",
    "S": 0.6368499994,
    "R": 0.6518999934,
-   "chance": 0.7167778239645797,
-   "inv": null,
+   "chance": 0.6951835063854501,
+   "inv": 0.6541574925000001,
    "phase": "A",
    "tf": "1h",
-   "tag": "2026-12-16T18:00:00+00:00|BALANCED"
+   "tag": "2026-12-16T18:00:00+00:00|leaning DISTRIBUTION"
   },
   "6A|15m": {
    "id": "2026-12-24T15:00:00+00:00",
@@ -989,7 +976,7 @@
    "grade": "none",
    "S": 0.6470000148,
    "R": 0.6531000137,
-   "chance": 0.5327850018136882,
+   "chance": 0.5163937201693575,
    "inv": null,
    "phase": "B",
    "tf": "15m",
@@ -1015,7 +1002,7 @@
    "grade": "none",
    "S": 0.006122999825,
    "R": 0.006463000085,
-   "chance": 0.33897068343418296,
+   "chance": 0.3352940171281046,
    "inv": null,
    "phase": "B",
    "tf": "1d",
@@ -1028,7 +1015,7 @@
    "grade": "none",
    "S": 1.154399991,
    "R": 1.182899952,
-   "chance": 0.4719303563257504,
+   "chance": 0.457895003786146,
    "inv": null,
    "phase": "B",
    "tf": "1h",
@@ -1036,16 +1023,16 @@
   },
   "6S|15m": {
    "id": "2026-12-28T08:45:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "MARKDOWN under way (phase E)",
+   "side": -1,
+   "grade": "resolved",
    "S": 1.166049957,
    "R": 1.168949962,
-   "chance": 0.577598917932905,
+   "chance": null,
    "inv": null,
-   "phase": "D",
+   "phase": "E",
    "tf": "15m",
-   "tag": "2026-12-28T08:45:00+00:00|BALANCED"
+   "tag": "2026-12-28T08:45:00+00:00|MARKDOWN under way (phase E)"
   },
   "GC|1d": {
    "id": "2026-03-22T22:00:00+00:00",
@@ -1062,22 +1049,21 @@
   },
   "GC|4h": {
    "id": "2026-11-25T15:00:00+00:00",
-   "label": "leaning DISTRIBUTION",
-   "side": -1,
-   "grade": "lean",
+   "label": "BALANCED",
+   "side": 0,
+   "grade": "none",
    "S": 3453.800049,
    "R": 3881.199951,
-   "chance": 0.4425595352616624,
-   "inv": 3945.3099363,
+   "chance": 0.4479410269027156,
+   "inv": null,
    "phase": "B",
    "tf": "4h",
-   "tag": "2026-11-25T15:00:00+00:00|leaning DISTRIBUTION"
+   "tag": "2026-11-25T15:00:00+00:00|BALANCED"
   }
  },
  "camp_pend": {
-  "6A|1h": "2026-12-16T18:00:00+00:00|leaning DISTRIBUTION",
-  "6S|15m": "2026-12-28T08:45:00+00:00|MARKDOWN under way (phase E)",
-  "GC|4h": "2026-11-25T15:00:00+00:00|BALANCED"
+  "6B|15m": "2026-12-24T15:15:00+00:00|leaning ACCUMULATION",
+  "6N|1h": "2026-12-22T15:00:00+00:00|BALANCED"
  },
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
