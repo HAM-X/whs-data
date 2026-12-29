@@ -5845,7 +5845,7 @@
 "target": 3552.850098,
 "inv": 3990.649902,
 "chance": 0.631,
-"status": "open",
+"status": "hit",
 "wick": true,
 "label": "leaning DISTRIBUTION",
 "grade": "lean",
