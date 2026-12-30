@@ -1,5 +1,7 @@
 {
- "problems": {},
+ "problems": {
+  "6N:source": "6N: download failed (no data returned)"
+ },
  "last_ok_day": "2026-12-30",
  "last_brief_day": "2026-12-30",
  "news_alerted": [
@@ -65,7 +67,7 @@
   "6J 4h": "SIDEWAYS",
   "6J 1h": "SIDEWAYS",
   "6J 15m": "TREND \u2191",
-  "6J 5m": "SIDEWAYS",
+  "6J 5m": "WAIT",
   "6C 4h": "SIDEWAYS",
   "6C 1h": "TREND \u2193",
   "6C 15m": "TREND \u2193",
@@ -77,12 +79,12 @@
   "GC 4h": "WAIT",
   "GC 1h": "TREND \u2193",
   "GC 15m": "TREND \u2191",
-  "GC 5m": "WATCH"
+  "GC 5m": "BUY ZONE \u2705"
  },
  "watch": {
   "6N 1h": "support@0.53765"
  },
- "htr_since": "2026-12-30T10:18:32.148131+00:00",
+ "htr_since": "2026-12-30T11:12:00.883669+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -844,7 +846,7 @@
    "grade": "none",
    "S": 0.6470000148,
    "R": 0.6518999934,
-   "chance": 0.3010169268902457,
+   "chance": 0.32142856705537415,
    "inv": null,
    "phase": "B",
    "tf": "4h",
@@ -857,7 +859,7 @@
    "grade": "none",
    "S": 0.6368499994,
    "R": 0.6518999934,
-   "chance": 0.6038200447123081,
+   "chance": 0.6104656686241867,
    "inv": null,
    "phase": "A",
    "tf": "1h",
@@ -870,7 +872,7 @@
    "grade": "none",
    "S": 0.6470000148,
    "R": 0.6531000137,
-   "chance": 0.2909806385374871,
+   "chance": 0.30737680542860407,
    "inv": null,
    "phase": "B",
    "tf": "15m",
@@ -896,7 +898,7 @@
    "grade": "none",
    "S": 0.006122999825,
    "R": 0.006463000085,
-   "chance": 0.35073547002581734,
+   "chance": 0.35000000000000026,
    "inv": null,
    "phase": "B",
    "tf": "1d",
@@ -909,7 +911,7 @@
    "grade": "none",
    "S": 1.154399991,
    "R": 1.182899952,
-   "chance": 0.3973679735912619,
+   "chance": 0.404386702494083,
    "inv": null,
    "phase": "B",
    "tf": "1h",
@@ -948,7 +950,7 @@
    "grade": "none",
    "S": 3453.800049,
    "R": 3881.199951,
-   "chance": 0.37388854267916993,
+   "chance": 0.36944300001266744,
    "inv": null,
    "phase": "B",
    "tf": "4h",
