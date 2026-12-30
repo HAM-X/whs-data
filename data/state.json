@@ -1,5 +1,8 @@
 {
- "problems": {},
+ "problems": {
+  "6B:source": "6B: download failed (no data returned)",
+  "6N:source": "6N: download failed (no data returned)"
+ },
  "last_ok_day": "2026-12-30",
  "last_brief_day": "2026-12-30",
  "news_alerted": [
@@ -52,16 +55,16 @@
   "6E 5m": "TREND \u2193",
   "6B 4h": "TREND \u2193",
   "6B 1h": "TREND \u2193",
-  "6B 15m": "TREND \u2193",
+  "6B 15m": "WAIT",
   "6B 5m": "TREND \u2193",
   "6A 4h": "WAIT",
   "6A 1h": "WAIT",
-  "6A 15m": "WAIT",
+  "6A 15m": "BUY ZONE \u2705",
   "6A 5m": "TREND \u2193",
   "6N 4h": "TREND \u2193",
   "6N 1h": "BUY ZONE",
   "6N 15m": "TREND \u2193",
-  "6N 5m": "TREND \u2193",
+  "6N 5m": "TREND \u2191",
   "6J 4h": "SIDEWAYS",
   "6J 1h": "SIDEWAYS",
   "6J 15m": "TREND \u2191",
@@ -69,18 +72,18 @@
   "6C 4h": "SIDEWAYS",
   "6C 1h": "TREND \u2193",
   "6C 15m": "TREND \u2193",
-  "6C 5m": "TREND \u2193",
+  "6C 5m": "TREND \u2191",
   "6S 4h": "TREND \u2193",
   "6S 1h": "WAIT",
   "6S 15m": "TREND \u2193",
-  "6S 5m": "WAIT",
+  "6S 5m": "BUY ZONE",
   "GC 4h": "WAIT",
   "GC 1h": "TREND \u2193",
   "GC 15m": "TREND \u2193",
   "GC 5m": "TREND \u2193"
  },
  "watch": {},
- "htr_since": "2026-12-30T13:12:00.711636+00:00",
+ "htr_since": "2026-12-30T14:12:00.632119+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -370,6 +373,16 @@
    "bar": "2026-12-29T16:15:00+00:00",
    "side": -1
   },
+  "6B|15m|2026-12-30T10:00:00+00:00|AR|0|2026-12-30T13": {
+   "key": "6B",
+   "tf": "15m",
+   "rid": "2026-12-30T10:00:00+00:00",
+   "fam": "AR",
+   "name": "AR",
+   "price": 1.272699952,
+   "bar": "2026-12-30T13:30:00+00:00",
+   "side": 0
+  },
   "6A|4h|2026-12-24T03:00:00+00:00|AR|0|2026-12-28T07": {
    "key": "6A",
    "tf": "4h",
@@ -399,6 +412,16 @@
    "price": 0.6470000148,
    "bar": "2026-12-28T07:00:00+00:00",
    "side": 0
+  },
+  "6A|15m|2026-12-24T15:00:00+00:00|ST|1|2026-12-30T13": {
+   "key": "6A",
+   "tf": "15m",
+   "rid": "2026-12-24T15:00:00+00:00",
+   "fam": "ST",
+   "name": "ST",
+   "price": 0.646600008,
+   "bar": "2026-12-30T13:00:00+00:00",
+   "side": 1
   },
   "6A|1d|2026-05-05T22:00:00+00:00|AR|0|2026-06-29T22": {
    "key": "6A",
@@ -850,17 +873,17 @@
    "tag": "2026-12-18T06:00:00+00:00|MARKDOWN under way (phase E)"
   },
   "6B|15m": {
-   "id": "2026-12-24T15:15:00+00:00",
-   "label": "MARKDOWN under way (phase E)",
-   "side": -1,
-   "grade": "resolved",
-   "S": 1.275900006,
-   "R": 1.283100009,
-   "chance": null,
+   "id": "2026-12-30T10:00:00+00:00",
+   "label": "BALANCED",
+   "side": 0,
+   "grade": "none",
+   "S": 1.270900011,
+   "R": 1.272699952,
+   "chance": 0.5277999389979974,
    "inv": null,
-   "phase": "E",
+   "phase": "A",
    "tf": "15m",
-   "tag": "2026-12-24T15:15:00+00:00|MARKDOWN under way (phase E)"
+   "tag": "2026-12-30T10:00:00+00:00|BALANCED"
   },
   "6A|1d": {
    "id": "2026-05-05T22:00:00+00:00",
@@ -882,7 +905,7 @@
    "grade": "none",
    "S": 0.6470000148,
    "R": 0.6518999934,
-   "chance": 0.2653026484646278,
+   "chance": 0.2551029100412821,
    "inv": null,
    "phase": "B",
    "tf": "4h",
@@ -895,7 +918,7 @@
    "grade": "none",
    "S": 0.6368499994,
    "R": 0.6518999934,
-   "chance": 0.5921921862560211,
+   "chance": 0.5888713543673179,
    "inv": null,
    "phase": "A",
    "tf": "1h",
@@ -908,9 +931,9 @@
    "grade": "none",
    "S": 0.6470000148,
    "R": 0.6531000137,
-   "chance": 0.2622922399215514,
+   "chance": 0.25409904172277925,
    "inv": null,
-   "phase": "B",
+   "phase": "D",
    "tf": "15m",
    "tag": "2026-12-24T15:00:00+00:00|BALANCED"
   },
@@ -934,7 +957,7 @@
    "grade": "none",
    "S": 0.006122999825,
    "R": 0.006463000085,
-   "chance": 0.3477942737455547,
+   "chance": 0.35073547002581734,
    "inv": null,
    "phase": "B",
    "tf": "1d",
@@ -947,7 +970,7 @@
    "grade": "none",
    "S": 1.154399991,
    "R": 1.182899952,
-   "chance": 0.3833326385955386,
+   "chance": 0.3973679735912619,
    "inv": null,
    "phase": "B",
    "tf": "1h",
@@ -955,16 +978,16 @@
   },
   "6S|15m": {
    "id": "2026-12-29T07:15:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "MARKDOWN under way (phase E)",
+   "side": -1,
+   "grade": "resolved",
    "S": 1.16534996,
    "R": 1.169049978,
-   "chance": 0.0,
+   "chance": null,
    "inv": null,
-   "phase": "D",
+   "phase": "E",
    "tf": "15m",
-   "tag": "2026-12-29T07:15:00+00:00|BALANCED"
+   "tag": "2026-12-29T07:15:00+00:00|MARKDOWN under way (phase E)"
   },
   "GC|1d": {
    "id": "2026-03-22T22:00:00+00:00",
@@ -986,16 +1009,14 @@
    "grade": "none",
    "S": 3453.800049,
    "R": 3881.199951,
-   "chance": 0.34861964006720797,
+   "chance": 0.3613710491679055,
    "inv": null,
    "phase": "B",
    "tf": "4h",
    "tag": "2026-11-25T15:00:00+00:00|BALANCED"
   }
  },
- "camp_pend": {
-  "6S|15m": "2026-12-29T07:15:00+00:00|MARKDOWN under way (phase E)"
- },
+ "camp_pend": {},
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
   "6C|1h|2026-10-14T14:00:00+00:00|confirm|1": "2026-10-30T10:12:01.287767+00:00",
