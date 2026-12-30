@@ -1,7 +1,13 @@
 {
  "problems": {
+  "6E:source": "6E: download failed (no data returned)",
+  "6B:source": "6B: download failed (no data returned)",
   "6A:source": "6A: download failed (no data returned)",
-  "6C:source": "6C: download failed (no data returned)"
+  "6N:source": "6N: download failed (no data returned)",
+  "6J:source": "6J: download failed (no data returned)",
+  "6C:source": "6C: download failed (no data returned)",
+  "6S:source": "6S: download failed (no data returned)",
+  "GC:source": "GC: download failed (no data returned)"
  },
  "last_ok_day": "2026-12-30",
  "last_brief_day": "2026-12-30",
@@ -80,7 +86,7 @@
   "GC 5m": "WAIT"
  },
  "watch": {},
- "htr_since": "2026-12-30T16:12:00.706505+00:00",
+ "htr_since": "2026-12-30T17:12:00.994186+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
@@ -936,16 +942,16 @@
   },
   "6N|1h": {
    "id": "2026-12-22T15:00:00+00:00",
-   "label": "BALANCED",
-   "side": 0,
-   "grade": "none",
+   "label": "leaning DISTRIBUTION",
+   "side": -1,
+   "grade": "lean",
    "S": 0.5376499891,
    "R": 0.540899992,
-   "chance": 0.2346128444993209,
-   "inv": null,
+   "chance": 0.3115394527801901,
+   "inv": 0.5413874924350001,
    "phase": "D",
    "tf": "1h",
-   "tag": "2026-12-22T15:00:00+00:00|BALANCED"
+   "tag": "2026-12-22T15:00:00+00:00|leaning DISTRIBUTION"
   },
   "6J|1d": {
    "id": "2026-07-22T22:00:00+00:00",
@@ -1026,9 +1032,7 @@
    "tag": "2026-11-25T15:00:00+00:00|BALANCED"
   }
  },
- "camp_pend": {
-  "6N|1h": "2026-12-22T15:00:00+00:00|leaning DISTRIBUTION"
- },
+ "camp_pend": {},
  "camp_hits": {
   "GC|1d|2026-03-22T22:00:00+00:00|confirm|-1": "2026-10-30T00:12:14.208995+00:00",
   "6C|1h|2026-10-14T14:00:00+00:00|confirm|1": "2026-10-30T10:12:01.287767+00:00",
