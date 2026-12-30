@@ -1,5 +1,7 @@
 {
- "problems": {},
+ "problems": {
+  "6S:source": "6S: download failed (no data returned)"
+ },
  "last_ok_day": "2026-12-30",
  "last_brief_day": "2026-12-30",
  "news_alerted": [
@@ -80,7 +82,7 @@
  "watch": {
   "6N 1h": "support@0.53765"
  },
- "htr_since": "2026-12-30T15:12:01.007719+00:00",
+ "htr_since": "2026-12-30T15:18:11.622521+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
