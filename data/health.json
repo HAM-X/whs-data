@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-01T08:12:00.524281+00:00",
- "run_local": "Fri 01 Jan 11:12",
+ "run_utc": "2027-01-01T09:12:01.427433+00:00",
+ "run_local": "Fri 01 Jan 12:12",
  "backfill": false,
  "problems": [
   {
@@ -46,20 +46,20 @@
   {
    "key": "EURUSD:stale",
    "sym": "EURUSD",
-   "text": "EURUSD: newest bar is 3h behind",
-   "lag": 3.0
+   "text": "EURUSD: newest bar is 4h behind",
+   "lag": 4.0
   },
   {
    "key": "GBPUSD:stale",
    "sym": "GBPUSD",
-   "text": "GBPUSD: newest bar is 3h behind",
-   "lag": 3.0
+   "text": "GBPUSD: newest bar is 4h behind",
+   "lag": 4.0
   },
   {
    "key": "USDCHF:stale",
    "sym": "USDCHF",
-   "text": "USDCHF: newest bar is 4h behind",
-   "lag": 4.0
+   "text": "USDCHF: newest bar is 5h behind",
+   "lag": 5.0
   },
   {
    "key": "ALL:stale",
@@ -203,48 +203,48 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13679,
+   "bars": 13680,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T07:00:00+00:00",
-   "last_local": "Fri 01 Jan 10:00",
+   "last": "2027-01-01T08:00:00+00:00",
+   "last_local": "Fri 01 Jan 11:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13674,
+   "bars": 13675,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T07:00:00+00:00",
-   "last_local": "Fri 01 Jan 10:00",
+   "last": "2027-01-01T08:00:00+00:00",
+   "last_local": "Fri 01 Jan 11:00",
    "error": null,
    "status": "ok"
   },
   "USDJPY": {
    "kind": "spot",
    "yahoo": "JPY=X",
-   "bars": 13515,
+   "bars": 13516,
    "added": 1,
-   "revised": 98,
+   "revised": 99,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T07:00:00+00:00",
-   "last_local": "Fri 01 Jan 10:00",
+   "last": "2027-01-01T08:00:00+00:00",
+   "last_local": "Fri 01 Jan 11:00",
    "error": null,
    "status": "ok"
   },
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13681,
+   "bars": 13682,
    "added": 1,
-   "revised": 103,
+   "revised": 104,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T07:00:00+00:00",
-   "last_local": "Fri 01 Jan 10:00",
+   "last": "2027-01-01T08:00:00+00:00",
+   "last_local": "Fri 01 Jan 11:00",
    "error": null,
    "status": "ok"
   },
