@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-01T06:12:01.261738+00:00",
- "run_local": "Fri 01 Jan 09:12",
+ "run_utc": "2027-01-01T07:12:01.345611+00:00",
+ "run_local": "Fri 01 Jan 10:12",
  "backfill": false,
  "problems": [
   {
@@ -42,6 +42,12 @@
    "key": "GC:source",
    "sym": "GC",
    "text": "GC: download failed (no data returned)"
+  },
+  {
+   "key": "USDCHF:stale",
+   "sym": "USDCHF",
+   "text": "USDCHF: newest bar is 3h behind",
+   "lag": 3.0
   },
   {
    "key": "ALL:stale",
@@ -185,48 +191,48 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13677,
+   "bars": 13678,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T05:00:00+00:00",
-   "last_local": "Fri 01 Jan 08:00",
+   "last": "2027-01-01T06:00:00+00:00",
+   "last_local": "Fri 01 Jan 09:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13672,
+   "bars": 13673,
    "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T05:00:00+00:00",
-   "last_local": "Fri 01 Jan 08:00",
+   "last": "2027-01-01T06:00:00+00:00",
+   "last_local": "Fri 01 Jan 09:00",
    "error": null,
    "status": "ok"
   },
   "USDJPY": {
    "kind": "spot",
    "yahoo": "JPY=X",
-   "bars": 13513,
+   "bars": 13514,
    "added": 1,
-   "revised": 96,
+   "revised": 97,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T05:00:00+00:00",
-   "last_local": "Fri 01 Jan 08:00",
+   "last": "2027-01-01T06:00:00+00:00",
+   "last_local": "Fri 01 Jan 09:00",
    "error": null,
    "status": "ok"
   },
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13679,
+   "bars": 13680,
    "added": 1,
-   "revised": 101,
+   "revised": 102,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T05:00:00+00:00",
-   "last_local": "Fri 01 Jan 08:00",
+   "last": "2027-01-01T06:00:00+00:00",
+   "last_local": "Fri 01 Jan 09:00",
    "error": null,
    "status": "ok"
   },
@@ -240,7 +246,7 @@
    "last": "2027-01-01T03:00:00+00:00",
    "last_local": "Fri 01 Jan 06:00",
    "error": null,
-   "status": "ok"
+   "status": "problem"
   },
   "XAUUSD": {
    "kind": "spot",
