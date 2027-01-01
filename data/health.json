@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-01T02:12:01.081117+00:00",
- "run_local": "Fri 01 Jan 05:12",
+ "run_utc": "2027-01-01T02:23:06.243348+00:00",
+ "run_local": "Fri 01 Jan 05:23",
  "backfill": false,
  "problems": [
   {
@@ -210,7 +210,7 @@
    "kind": "spot",
    "yahoo": "AUDUSD=X",
    "bars": 13673,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2027-01-01T01:00:00+00:00",
@@ -222,7 +222,7 @@
    "kind": "spot",
    "yahoo": "NZDUSD=X",
    "bars": 13668,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2027-01-01T01:00:00+00:00",
@@ -246,8 +246,8 @@
    "kind": "spot",
    "yahoo": "CAD=X",
    "bars": 13675,
-   "added": 1,
-   "revised": 97,
+   "added": 0,
+   "revised": 98,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2027-01-01T01:00:00+00:00",
    "last_local": "Fri 01 Jan 04:00",
