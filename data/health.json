@@ -1,72 +1,8 @@
 {
- "run_utc": "2027-01-01T22:25:26.261955+00:00",
- "run_local": "Sat 02 Jan 01:25",
+ "run_utc": "2027-01-01T23:12:01.212376+00:00",
+ "run_local": "Sat 02 Jan 02:12",
  "backfill": false,
- "problems": [
-  {
-   "key": "6E:source",
-   "sym": "6E",
-   "text": "6E: download failed (no data returned)"
-  },
-  {
-   "key": "6B:source",
-   "sym": "6B",
-   "text": "6B: download failed (no data returned)"
-  },
-  {
-   "key": "6A:source",
-   "sym": "6A",
-   "text": "6A: download failed (no data returned)"
-  },
-  {
-   "key": "6N:source",
-   "sym": "6N",
-   "text": "6N: download failed (no data returned)"
-  },
-  {
-   "key": "6J:source",
-   "sym": "6J",
-   "text": "6J: download failed (no data returned)"
-  },
-  {
-   "key": "6C:source",
-   "sym": "6C",
-   "text": "6C: download failed (no data returned)"
-  },
-  {
-   "key": "6S:source",
-   "sym": "6S",
-   "text": "6S: download failed (no data returned)"
-  },
-  {
-   "key": "GC:source",
-   "sym": "GC",
-   "text": "GC: download failed (no data returned)"
-  },
-  {
-   "key": "EURUSD:stale",
-   "sym": "EURUSD",
-   "text": "EURUSD: newest bar is 17h behind",
-   "lag": 17.0
-  },
-  {
-   "key": "GBPUSD:stale",
-   "sym": "GBPUSD",
-   "text": "GBPUSD: newest bar is 17h behind",
-   "lag": 17.0
-  },
-  {
-   "key": "USDCHF:stale",
-   "sym": "USDCHF",
-   "text": "USDCHF: newest bar is 18h behind",
-   "lag": 18.0
-  },
-  {
-   "key": "ALL:stale",
-   "sym": "ALL",
-   "text": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
-  }
- ],
+ "problems": [],
  "symbols": {
   "6E": {
    "kind": "future",
@@ -78,7 +14,7 @@
    "last": "2026-12-30T15:00:00+00:00",
    "last_local": "Wed 30 Dec 18:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "6B": {
    "kind": "future",
@@ -90,7 +26,7 @@
    "last": "2026-12-30T15:00:00+00:00",
    "last_local": "Wed 30 Dec 18:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "6A": {
    "kind": "future",
@@ -102,7 +38,7 @@
    "last": "2026-12-30T14:00:00+00:00",
    "last_local": "Wed 30 Dec 17:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "6N": {
    "kind": "future",
@@ -114,7 +50,7 @@
    "last": "2026-12-30T15:00:00+00:00",
    "last_local": "Wed 30 Dec 18:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "6J": {
    "kind": "future",
@@ -126,7 +62,7 @@
    "last": "2026-12-30T15:00:00+00:00",
    "last_local": "Wed 30 Dec 18:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "6C": {
    "kind": "future",
@@ -138,7 +74,7 @@
    "last": "2026-12-30T14:00:00+00:00",
    "last_local": "Wed 30 Dec 17:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "6S": {
    "kind": "future",
@@ -150,7 +86,7 @@
    "last": "2026-12-30T15:00:00+00:00",
    "last_local": "Wed 30 Dec 18:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "GC": {
    "kind": "future",
@@ -162,7 +98,7 @@
    "last": "2026-12-30T15:00:00+00:00",
    "last_local": "Wed 30 Dec 18:00",
    "error": "no data returned",
-   "status": "problem"
+   "status": "ok"
   },
   "DX": {
    "kind": "future",
@@ -174,53 +110,53 @@
    "last": "2026-12-31T23:00:00+00:00",
    "last_local": "Fri 01 Jan 02:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "EURUSD": {
    "kind": "spot",
    "yahoo": "EURUSD=X",
-   "bars": 13587,
-   "added": 0,
+   "bars": 13588,
+   "added": 1,
    "revised": 97,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T04:00:00+00:00",
-   "last_local": "Fri 01 Jan 07:00",
+   "last": "2027-01-01T22:00:00+00:00",
+   "last_local": "Sat 02 Jan 01:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "GBPUSD": {
    "kind": "spot",
    "yahoo": "GBPUSD=X",
-   "bars": 13591,
-   "added": 0,
+   "bars": 13592,
+   "added": 1,
    "revised": 97,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T04:00:00+00:00",
-   "last_local": "Fri 01 Jan 07:00",
+   "last": "2027-01-01T22:00:00+00:00",
+   "last_local": "Sat 02 Jan 01:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13693,
-   "added": 0,
+   "bars": 13694,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T21:00:00+00:00",
-   "last_local": "Sat 02 Jan 00:00",
+   "last": "2027-01-01T22:00:00+00:00",
+   "last_local": "Sat 02 Jan 01:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13688,
-   "added": 0,
+   "bars": 13689,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T21:00:00+00:00",
-   "last_local": "Sat 02 Jan 00:00",
+   "last": "2027-01-01T22:00:00+00:00",
+   "last_local": "Sat 02 Jan 01:00",
    "error": null,
    "status": "ok"
   },
@@ -239,12 +175,12 @@
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13695,
-   "added": 0,
+   "bars": 13696,
+   "added": 1,
    "revised": 118,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T21:00:00+00:00",
-   "last_local": "Sat 02 Jan 00:00",
+   "last": "2027-01-01T22:00:00+00:00",
+   "last_local": "Sat 02 Jan 01:00",
    "error": null,
    "status": "ok"
   },
@@ -258,7 +194,7 @@
    "last": "2027-01-01T03:00:00+00:00",
    "last_local": "Fri 01 Jan 06:00",
    "error": null,
-   "status": "problem"
+   "status": "ok"
   },
   "XAUUSD": {
    "kind": "spot",

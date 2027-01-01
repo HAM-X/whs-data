@@ -1,18 +1,5 @@
 {
- "problems": {
-  "6E:source": "6E: download failed (no data returned)",
-  "6B:source": "6B: download failed (no data returned)",
-  "6A:source": "6A: download failed (no data returned)",
-  "6N:source": "6N: download failed (no data returned)",
-  "6J:source": "6J: download failed (no data returned)",
-  "6C:source": "6C: download failed (no data returned)",
-  "6S:source": "6S: download failed (no data returned)",
-  "GC:source": "GC: download failed (no data returned)",
-  "EURUSD:stale": "EURUSD: newest bar is 17h behind",
-  "GBPUSD:stale": "GBPUSD: newest bar is 17h behind",
-  "USDCHF:stale": "USDCHF: newest bar is 18h behind",
-  "ALL:stale": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
- },
+ "problems": {},
  "last_ok_day": "2026-12-30",
  "last_brief_day": "2027-01-01",
  "news_alerted": [
@@ -79,7 +66,7 @@
   "GC 5m": "WAIT"
  },
  "watch": {},
- "htr_since": "2027-01-01T22:25:26.261955+00:00",
+ "htr_since": "2027-01-01T23:12:01.212376+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
