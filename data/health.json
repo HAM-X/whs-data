@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-01T17:23:11.866906+00:00",
- "run_local": "Fri 01 Jan 20:23",
+ "run_utc": "2027-01-01T18:12:01.330192+00:00",
+ "run_local": "Fri 01 Jan 21:12",
  "backfill": false,
  "problems": [
   {
@@ -46,20 +46,20 @@
   {
    "key": "EURUSD:stale",
    "sym": "EURUSD",
-   "text": "EURUSD: newest bar is 12h behind",
-   "lag": 12.0
+   "text": "EURUSD: newest bar is 13h behind",
+   "lag": 13.0
   },
   {
    "key": "GBPUSD:stale",
    "sym": "GBPUSD",
-   "text": "GBPUSD: newest bar is 12h behind",
-   "lag": 12.0
+   "text": "GBPUSD: newest bar is 13h behind",
+   "lag": 13.0
   },
   {
    "key": "USDCHF:stale",
    "sym": "USDCHF",
-   "text": "USDCHF: newest bar is 13h behind",
-   "lag": 13.0
+   "text": "USDCHF: newest bar is 14h behind",
+   "lag": 14.0
   },
   {
    "key": "ALL:stale",
@@ -203,48 +203,48 @@
   "AUDUSD": {
    "kind": "spot",
    "yahoo": "AUDUSD=X",
-   "bars": 13688,
-   "added": 0,
+   "bars": 13689,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T16:00:00+00:00",
-   "last_local": "Fri 01 Jan 19:00",
+   "last": "2027-01-01T17:00:00+00:00",
+   "last_local": "Fri 01 Jan 20:00",
    "error": null,
    "status": "ok"
   },
   "NZDUSD": {
    "kind": "spot",
    "yahoo": "NZDUSD=X",
-   "bars": 13683,
-   "added": 0,
+   "bars": 13684,
+   "added": 1,
    "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T16:00:00+00:00",
-   "last_local": "Fri 01 Jan 19:00",
+   "last": "2027-01-01T17:00:00+00:00",
+   "last_local": "Fri 01 Jan 20:00",
    "error": null,
    "status": "ok"
   },
   "USDJPY": {
    "kind": "spot",
    "yahoo": "JPY=X",
-   "bars": 13524,
-   "added": 0,
+   "bars": 13525,
+   "added": 1,
    "revised": 108,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T16:00:00+00:00",
-   "last_local": "Fri 01 Jan 19:00",
+   "last": "2027-01-01T17:00:00+00:00",
+   "last_local": "Fri 01 Jan 20:00",
    "error": null,
    "status": "ok"
   },
   "USDCAD": {
    "kind": "spot",
    "yahoo": "CAD=X",
-   "bars": 13690,
-   "added": 0,
+   "bars": 13691,
+   "added": 1,
    "revised": 113,
    "first": "2024-10-16T23:00:00+00:00",
-   "last": "2027-01-01T16:00:00+00:00",
-   "last_local": "Fri 01 Jan 19:00",
+   "last": "2027-01-01T17:00:00+00:00",
+   "last_local": "Fri 01 Jan 20:00",
    "error": null,
    "status": "ok"
   },
@@ -253,7 +253,7 @@
    "yahoo": "CHF=X",
    "bars": 13527,
    "added": 0,
-   "revised": 4,
+   "revised": 0,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2027-01-01T03:00:00+00:00",
    "last_local": "Fri 01 Jan 06:00",
