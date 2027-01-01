@@ -8,11 +8,11 @@
   "6C:source": "6C: download failed (no data returned)",
   "6S:source": "6S: download failed (no data returned)",
   "GC:source": "GC: download failed (no data returned)",
-  "EURUSD:stale": "EURUSD: newest bar is 3h behind",
-  "GBPUSD:stale": "GBPUSD: newest bar is 3h behind",
-  "USDJPY:stale": "USDJPY: newest bar is 3h behind",
-  "USDCHF:stale": "USDCHF: newest bar is 4h behind",
-  "ALL:stale": "8 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
+  "EURUSD:stale": "EURUSD: newest bar is 4h behind",
+  "GBPUSD:stale": "GBPUSD: newest bar is 4h behind",
+  "USDJPY:stale": "USDJPY: newest bar is 4h behind",
+  "USDCHF:stale": "USDCHF: newest bar is 5h behind",
+  "ALL:stale": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
  },
  "last_ok_day": "2026-12-30",
  "last_brief_day": "2026-12-31",
@@ -81,7 +81,7 @@
   "GC 5m": "WAIT"
  },
  "watch": {},
- "htr_since": "2027-01-01T02:23:06.243348+00:00",
+ "htr_since": "2027-01-01T03:12:01.097946+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
