@@ -8,9 +8,9 @@
   "6C:source": "6C: download failed (no data returned)",
   "6S:source": "6S: download failed (no data returned)",
   "GC:source": "GC: download failed (no data returned)",
-  "EURUSD:stale": "EURUSD: newest bar is 10h behind",
-  "GBPUSD:stale": "GBPUSD: newest bar is 10h behind",
-  "USDCHF:stale": "USDCHF: newest bar is 11h behind",
+  "EURUSD:stale": "EURUSD: newest bar is 11h behind",
+  "GBPUSD:stale": "GBPUSD: newest bar is 11h behind",
+  "USDCHF:stale": "USDCHF: newest bar is 12h behind",
   "ALL:stale": "9 of 9 futures behind at once \u2014 exchange holiday or Yahoo outage"
  },
  "last_ok_day": "2026-12-30",
@@ -79,7 +79,7 @@
   "GC 5m": "WAIT"
  },
  "watch": {},
- "htr_since": "2027-01-01T15:12:00.426331+00:00",
+ "htr_since": "2027-01-01T16:12:01.348543+00:00",
  "htr_armed": {
   "6A|15m|2026-10-28T00:30:00+00:00|1": true,
   "6A|15m|2026-10-28T00:30:00+00:00|-1": false,
