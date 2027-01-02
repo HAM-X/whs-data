@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-02T08:12:01.082352+00:00",
- "run_local": "Sat 02 Jan 11:12",
+ "run_utc": "2027-01-02T08:25:06.504497+00:00",
+ "run_local": "Sat 02 Jan 11:25",
  "backfill": false,
  "problems": [],
  "symbols": {
@@ -189,7 +189,7 @@
    "yahoo": "CHF=X",
    "bars": 13527,
    "added": 0,
-   "revised": 0,
+   "revised": 4,
    "first": "2024-10-16T23:00:00+00:00",
    "last": "2027-01-01T03:00:00+00:00",
    "last_local": "Fri 01 Jan 06:00",
